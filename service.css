@@ -1,0 +1,663 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.header {
+    padding: 10px 0;
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 1630px;
+    margin: 0 auto;
+    padding: 0px 15px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: inherit;
+}
+
+.navbar h1 {
+    cursor: pointer;
+}
+
+.navbar span {
+    font-family: "Reenie Beanie", cursive;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+
+.navbaricon a {
+    letter-spacing: 1.2px;
+    color: #6d6a6a;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px;
+    transition: 0.3s ease;
+    outline: none;
+}
+
+.navbaricon a:hover,
+.navbaricon a.active {
+    color: #f39c12;
+}
+
+.your-active-class {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    backdrop-filter: blur(35px);
+    transition: all 0.3s ease;
+    margin: 0 auto;
+}
+
+.icons {
+    position: absolute;
+    right: 5%;
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #000;
+}
+
+#check {
+    display: none;
+}
+
+
+/* home */
+
+.servicehome {
+    overflow: hidden;
+    position: relative;
+    background-image:
+        url(./Images/servicehone.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.servicehome::before {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 50%);
+    content: '';
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+
+}
+
+.homecontent h1 {
+    position: relative;
+    font-family: "Tangerine", cursive;
+    font-size: 50px;
+    color: #fff;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.homecontent h1::after {
+    position: absolute;
+    content: "";
+    top: 100%;
+    left: 50%;
+    width: 10%;
+    height: 2px;
+    transform: translateX(-50%);
+    background-color: #fff;
+
+}
+
+/* mediaproduction */
+
+.mediaproduction {
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.mediacontainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.mediacontent {
+    width: 50%;
+    padding: 20px;
+}
+
+.mediacontent span {
+    color: #f8b400;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Tangerine", cursive;
+}
+
+.mediacontent h2 {
+    font-size: 34px;
+    font-family: "Tangerine", cursive;
+    margin-bottom: 20px;
+}
+
+.mediacontent p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 14px;
+    color: #666;
+    line-height: 25px;
+    margin-bottom: 10px;
+    /* text-align: justify; */
+}
+
+
+/* services */
+
+.services {
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.servicename {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.servicename span {
+    color: #f39c12;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Tangerine", cursive;
+}
+
+.servicename h2 {
+    font-size: 34px;
+    font-family: "Tangerine", cursive;
+}
+
+.sec-col {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.cardone {
+    background-color: #fff;
+}
+
+.cardtwo {
+    background-color: #cce6ff;
+}
+
+.icon-wrapper img {
+    width: 60px;
+    height: 60px;
+}
+
+.card h3 {
+    font-family: "Tangerine", cursive;
+    font-size: 20px;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.card p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 16px;
+    color: #555;
+    line-height: 28px;
+}
+
+/* testimonial */
+
+.testimonial {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff;
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.testimonial-rowtop {
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.testimonial-rowtop h2 {
+    font-family: "Tangerine", cursive;
+    font-size: 34px;
+    color: #f39c12;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.testimonial-rowtop p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 16px;
+}
+
+.slider-wrapper {
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.slider-wrapper:hover {
+    transform: translateY(-10px);
+}
+
+.slider-wrapper .owl-theme .item {
+    background-color: #fff;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.slider-wrapper .owl-theme .item .testi-avatar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider-wrapper .owl-theme .item .testi-avatar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.name h4 {
+    letter-spacing: 1px;
+    font-size: 16px;
+    color: #333;
+    margin-top: 10px;
+}
+
+.information p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 14px;
+    color: #666;
+    line-height: 24px;
+    margin-top: 10px;
+}
+
+.owl-carousel .owl-nav.disabled {
+    display: flex;
+}
+
+.owl-carousel .owl-nav {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    z-index: 10;
+    font-size: 20px;
+    color: #f8b400;
+}
+
+.owl-carousel .owl-nav button.owl-prev {
+    position: absolute;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.owl-carousel .owl-nav button.owl-next {
+    position: absolute;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/* footer */
+
+.footer {
+    background-color: #6d6a6a;
+    color: #fff;
+    padding: 70px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.footer-column1 {
+    width: 30%;
+}
+
+.footer-column1 h2 {
+    color: #000;
+    font-size: 33px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.footer-column1 span {
+    font-family: "Reenie Beanie", cursive;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+.footer-column1 p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.footer-column {
+    padding-left: 10%;
+}
+
+.footer-column h3 {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #f39c12;
+}
+
+.footer-column ul {
+    list-style-type: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    font-family: "Reenie Beanie", cursive;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #f8b400;
+}
+
+
+.portfolio-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.portfolio-links ul li {
+    margin-bottom: 10px;
+}
+
+.portfolio-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.portfolio-links ul li a:hover {
+    color: #f39c12;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    background-color: #f8b400;
+    padding: 10px;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #e3a200;
+}
+
+
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-bottom p {
+    font-family: "Reenie Beanie", cursive;
+    margin: 0;
+}
+
+@media only screen and (max-width: 991px) {
+
+    /* header */
+
+    .header {
+        padding: 8px 0;
+    }
+
+    .navbar h1 {
+        font-size: 28px;
+    }
+
+    .navbar span {
+        font-size: 28px;
+    }
+
+    .navbaricon a {
+        font-size: 12px;
+    }
+
+    /* home */
+    .homecontent h1 {
+        font-size: 40px;
+    }
+
+    /* service */
+    .services {
+        padding: 60px 0;
+    }
+
+    .servicename h2 {
+        font-size: 30px;
+    }
+
+    .servicename span {
+        font-size: 16px;
+    }
+
+    .sec-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 60px 0;
+    }
+
+    .testimonial-rowtop h2 {
+        font-size: 30px;
+    }
+
+    .testimonial-rowtop p {
+        font-size: 14px;
+    }
+
+    /* footer */
+
+    .footer {
+        padding: 60px 0;
+    }
+
+    .footer-container .footer-column1 {
+        width: 50%;
+    }
+
+    .footer-container .footer-column {
+        width: 50%;
+    }
+
+    .footer-container .footer-column1:nth-child(1) {
+        order: 1;
+    }
+
+    .footer-container .footer-column:nth-child(2) {
+        order: 3;
+    }
+
+    .footer-container .footer-column:nth-child(3) {
+        order: 4;
+    }
+
+    .footer-container .footer-column:nth-child(4) {
+        order: 2;
+    }
+
+}
+
+@media only screen and (max-width: 767px) {
+    .icons {
+        display: inline-flex;
+    }
+
+    #check:checked~.icons #menubar {
+        display: none;
+    }
+
+    .icons #closebar {
+        display: none;
+    }
+
+    #check:checked~.icons #closebar {
+        display: block;
+    }
+
+    .navbaricon {
+        background-color: #fff;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: 0;
+        transition: .3s ease;
+        overflow: hidden;
+    }
+
+    #check:checked~.navbaricon {
+        height: 250px;
+    }
+
+    .navbaricon a {
+        display: block;
+        font-size: 16px;
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    .navbar span {
+        font-size: 24px;
+    }
+
+    /* service */
+
+    .services {
+        padding: 50px 0;
+    }
+
+    .servicename h2 {
+        font-size: 28px;
+    }
+
+    .servicename span {
+        font-size: 14px;
+    }
+
+    .sec-col {
+        grid-template-columns: 1fr;
+    }
+
+
+
+    /* testimonial */
+
+    .testimonial {
+        padding: 50px 0;
+    }
+
+    .testimonial-rowtop h2 {
+        font-size: 28px;
+    }
+
+    .testimonial-rowtop p {
+        font-size: 12px;
+    }
+
+    /* footer */
+    .footer {
+        padding: 50px 0;
+    }
+
+    .footer-container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-container .footer-column1 {
+        width: 100%;
+    }
+
+    .footer-container .footer-column {
+        width: 100%;
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}

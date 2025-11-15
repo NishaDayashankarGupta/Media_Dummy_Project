@@ -1,0 +1,1164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.header {
+    padding: 10px 0;
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 1630px;
+    margin: 0 auto;
+    padding: 0px 15px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: inherit;
+}
+
+.navbar h1 {
+    cursor: pointer;
+}
+
+.navbar span {
+    font-family: "Reenie Beanie", cursive;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+
+.navbaricon a {
+    letter-spacing: 1.2px;
+    color: #6d6a6a;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px;
+    transition: 0.3s ease;
+    outline: none;
+}
+
+.navbaricon a:hover,
+.navbaricon a.active {
+    color: #f39c12;
+}
+
+.your-active-class {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    backdrop-filter: blur(35px);
+    transition: all 0.3s ease;
+    margin: 0 auto;
+}
+
+.icons {
+    position: absolute;
+    right: 5%;
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #000;
+}
+
+#check {
+    display: none;
+}
+
+/* home */
+
+.home-section {
+    overflow: hidden;
+    position: relative;
+    background-image:
+        url(./Images/aboutusbackgroud.webp);
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.home-section::before {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 50%);
+    content: '';
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+}
+
+.home-content h1 {
+    position: relative;
+    font-family: "Tangerine", cursive;
+    font-size: 50px;
+    color: #fff;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.home-content h1::after {
+    position: absolute;
+    content: "";
+    top: 100%;
+    left: 50%;
+    width: 10%;
+    height: 2px;
+    transform: translateX(-50%);
+    background-color: #fff;
+
+}
+
+/* about one */
+.about-us {
+    padding: 70px 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.about-us .about-text {
+    display: flex;
+    align-items: center;
+    /* gap: 20px; */
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+}
+
+.abouttext-content {
+    width: 50%;
+    padding-left: 20px;
+}
+
+.about-text h2 {
+    font-family: "Tangerine", cursive;
+    font-size: 34px;
+    color: #f39c12;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.abouttext-content .paragraph {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 16px;
+    padding-bottom: 20px;
+    color: #000;
+}
+
+.abouttext-content p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 14px;
+    color: #666;
+    line-height: 25px;
+}
+
+.aboutcontent {
+    width: 100%;
+    padding: 15px 0;
+}
+
+.aboutcontent ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.common {
+    width: 30%;
+    text-align: center;
+}
+
+.itemchart {
+    position: relative;
+    width: 100%;
+}
+
+.itemchart b {
+    font-family: "Reenie Beanie", cursive;
+    font-weight: 400;
+    letter-spacing: 6.4px;
+    font-size: 48px;
+    color: #e3a200;
+    opacity: 0.25;
+}
+
+.itemchart span {
+    position: absolute;
+    top: 50%;
+    left: 33%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #000;
+}
+
+.abouttext-content .btn {
+    padding: 15px 50px;
+    font-size: 16px;
+    border-radius: 30px;
+    background-color: #f8b400;
+    text-decoration: none;
+    color: white;
+    border-top-right-radius: 0;
+    transition: 0.5s;
+    display: inline-block;
+}
+
+.abouttext-content .btn:hover {
+    border-top-right-radius: 30px;
+}
+
+
+/* vision-mission-section */
+
+
+.vision-mission-section {
+    padding: 70px 0;
+    overflow: hidden;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-image:
+        url(./Images/vision.jpg);
+}
+
+.vision-mission-section::before {
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 50%);
+
+}
+
+.misionvisioncontent h2 {
+    position: relative;
+    font-family: "Tangerine", cursive;
+    text-align: center;
+    font-size: 34px;
+    color: #f39c12;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.misionvisioncontent h2::after {
+    position: absolute;
+    content: "";
+    top: 100%;
+    left: 50%;
+    width: 10%;
+    height: 2px;
+    transform: translateX(-50%);
+    background-color: #f39c12;
+}
+
+
+.vision {
+    width: 60%;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #fff;
+    border-radius: 100px 10px 10px 100px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.vision:hover {
+    transform: translateY(-5px);
+}
+
+.mission {
+    width: 60%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #fff;
+    border-radius: 10px 100px 100px 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    padding: 20px;
+    position: relative;
+}
+
+.mission:hover {
+    transform: translateY(-5px);
+}
+
+.vision-mission-image img {
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+
+.vision-mission-content h2 {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 30px;
+    color: #f39c12;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.vision-mission-content p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 16px;
+    color: #666;
+    line-height: 25px;
+    text-align: justify;
+}
+
+
+
+/* process */
+
+.process {
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.process-top {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.process-top h2 {
+    font-size: 34px;
+    letter-spacing: 3px;
+    color: #f8b400;
+    font-family: "Tangerine", cursive;
+}
+
+.process-top p {
+    font-size: 16px;
+    font-family: "Reenie Beanie", cursive;
+}
+
+.processboxcntent {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.arrow {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow img {
+    width: 150px;
+    height: auto;
+}
+
+.precossbox {
+    position: relative;
+    width: 50%;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.precossbox:hover {
+    transform: scale(1.03);
+}
+
+.processlist {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.processlist img {
+    width: 50px;
+    height: auto;
+}
+
+.processlist h3 {
+    font-size: 20px;
+    color: #f8b400;
+    font-family: "Tangerine", cursive;
+}
+
+.precossbox p {
+    font-family: "Reenie Beanie", cursive;
+    line-height: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* Achievement Section */
+
+.achievement-section {
+    padding: 70px 0;
+    overflow: hidden;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-image:
+        url(./Images/achivement.avif);
+}
+
+.achievement-section::before {
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 50%);
+}
+
+.section-title {
+    position: relative;
+}
+
+.section-title h2 {
+    font-family: "Tangerine", cursive;
+    font-size: 34px;
+    color: #f39c12;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.section-title p {
+    font-family: "Reenie Beanie", cursive;
+    text-align: center;
+    font-size: 16px;
+    padding-bottom: 30px;
+    color: #fff;
+}
+
+.achievement-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.achievement-card {
+    width: calc(33.33% - 20px);
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-10px);
+}
+
+.achievement-icon {
+    background-color: #f39c12;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.achievement-icon img {
+    width: 40px;
+    height: 40px;
+}
+
+.achievement-card h3 {
+    font-family: "Tangerine", cursive;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.achievement-card p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 16px;
+    color: #666;
+    line-height: 25px;
+    margin-top: 20px;
+}
+
+
+/* join now */
+
+.joinus {
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.joinuscontainer {
+    background-image: url(./Images/star.avif);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.joinuscontainer h2 {
+    font-family: "Tangerine", cursive;
+    color: #f39c12;
+    font-size: 40px;
+}
+
+.joinuscontainer p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 18px;
+    line-height: 25px;
+    color: #fff;
+}
+
+.joinuscontainer .btn {
+    padding: 15px 50px;
+    font-size: 16px;
+    border-radius: 30px;
+    background-color: #f8b400;
+    text-decoration: none;
+    color: #fff;
+    border-top-right-radius: 0;
+    transition: 0.5s;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.joinuscontainer .btn:hover {
+    border-top-right-radius: 30px;
+}
+
+
+
+/* footer */
+
+
+.footer {
+    background-color: #6d6a6a;
+    color: #fff;
+    padding: 70px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.footer-column1 {
+    width: 30%;
+}
+
+.footer-column1 h2 {
+    color: #000;
+    font-size: 33px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.footer-column1 span {
+    font-family: "Reenie Beanie", cursive;
+    color: #f39c12;
+    cursor: pointer;
+}
+
+.footer-column1 p {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.footer-column {
+    padding-left: 10%;
+}
+
+.footer-column h3 {
+    font-family: "Reenie Beanie", cursive;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #f39c12;
+}
+
+.footer-column ul {
+    list-style-type: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    font-family: "Reenie Beanie", cursive;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #f8b400;
+}
+
+
+.portfolio-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.portfolio-links ul li {
+    margin-bottom: 10px;
+}
+
+.portfolio-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.portfolio-links ul li a:hover {
+    color: #f39c12;
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    background-color: #f8b400;
+    padding: 10px;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #e3a200;
+}
+
+
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-bottom p {
+    font-family: "Reenie Beanie", cursive;
+    margin: 0;
+}
+
+
+
+@media only screen and (max-width: 991px) {
+
+    /* header */
+
+    .header {
+        padding: 8px 0;
+    }
+
+    .navbar h1 {
+        font-size: 28px;
+    }
+
+    .navbar span {
+        font-size: 28px;
+    }
+
+    .navbaricon a {
+        font-size: 12px;
+    }
+
+    /* home */
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    /* about */
+
+    .about-us {
+        padding: 60px 0;
+    }
+
+    .about-text {
+        justify-content: center;
+    }
+
+    .about-text h2 {
+        font-size: 30px;
+    }
+
+    .abouttext-content .paragraph {
+        font-size: 14px;
+    }
+
+    .abouttext-content p {
+        font-size: 12px;
+    }
+
+    .itemchart b {
+        font-size: 38px;
+    }
+
+    .itemchart span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .abouttext-content .btn {
+        font-size: 14px;
+        padding: 12px 40px;
+    }
+
+    /* vision-mission-section */
+
+
+    .vision-mission-section {
+        padding: 60px 0;
+        overflow: hidden;
+    }
+
+    .misionvisioncontent h2 {
+        font-size: 30px;
+    }
+
+    .vision {
+        width: 100%;
+        float: none;
+    }
+
+    .mission {
+        width: 100%;
+    }
+
+    .vision-mission-container {
+        justify-content: center;
+    }
+
+    .vision-mission-image img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .vision-mission-content h2 {
+        font-size: 26px;
+    }
+
+    .vision-mission-content p {
+        font-size: 14px;
+    }
+
+
+    /* story */
+
+    .story {
+        padding: 60px 0;
+    }
+
+    .storyright {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .serviceleft {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    /* process */
+    .processboxcntent {
+        justify-content: center;
+    }
+
+    .precossbox {
+        width: 48%;
+    }
+
+    .arrow img {
+        width: 120px;
+    }
+
+    /* Achievement Section */
+
+    .achievement-section {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .section-title p {
+        font-size: 14px;
+    }
+
+    .achievement-cards {
+        justify-content: center;
+    }
+
+    .achievement-card {
+        width: calc(50% - 20px);
+    }
+
+    /* join now */
+
+    .joinus {
+        padding: 60px 0;
+    }
+
+    .joinuscontainer {
+        padding: 40px;
+    }
+
+    .joinuscontainer h2 {
+        font-size: 32px;
+    }
+
+    .joinuscontainer p {
+        font-size: 16px;
+    }
+
+    .joinuscontainer .btn {
+        padding: 12px 40px;
+        font-size: 14px;
+    }
+
+    /* footer */
+
+    .footer {
+        padding: 60px 0;
+    }
+
+    .footer-container .footer-column1 {
+        width: 50%;
+    }
+
+    .footer-container .footer-column {
+        width: 50%;
+    }
+
+    .footer-container .footer-column1:nth-child(1) {
+        order: 1;
+    }
+
+    .footer-container .footer-column:nth-child(2) {
+        order: 3;
+    }
+
+    .footer-container .footer-column:nth-child(3) {
+        order: 4;
+    }
+
+    .footer-container .footer-column:nth-child(4) {
+        order: 2;
+    }
+}
+
+
+@media only screen and (max-width: 767px) {
+
+    .icons {
+        display: inline-flex;
+    }
+
+    #check:checked~.icons #menubar {
+        display: none;
+    }
+
+    .icons #closebar {
+        display: none;
+    }
+
+    #check:checked~.icons #closebar {
+        display: block;
+    }
+
+    .navbaricon {
+        background-color: #fff;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: 0;
+        transition: .3s ease;
+        overflow: hidden;
+    }
+
+    #check:checked~.navbaricon {
+        height: 250px;
+    }
+
+    .navbaricon a {
+        display: block;
+        font-size: 16px;
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    .navbar span {
+        font-size: 24px;
+    }
+
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    /* about us */
+
+    .about-us {
+        padding: 50px 0;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .abouttext-content {
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .about-text h2 {
+        font-size: 24px;
+    }
+
+    .abouttext-content .paragraph {
+        font-size: 12px;
+    }
+
+    .abouttext-content p {
+        line-height: 22px;
+    }
+
+    .aboutcontent {
+        padding: 10px 0;
+    }
+
+    .abouttext-content .btn {
+        font-size: 14px;
+        padding: 12px 30px;
+    }
+
+
+    /* vision-mission-section */
+    .vision-mission-section {
+        padding: 50px 0;
+    }
+
+    .misionvisioncontent h2 {
+        font-size: 28px;
+    }
+
+    .vision,
+    .mission {
+        width: 100%;
+        float: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+    }
+
+    .vision-mission-content h2 {
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .vision-mission-content p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+
+    /* story */
+
+    .story {
+        padding: 50px 0;
+    }
+
+    .storyright {
+        width: 100%;
+        text-align: center;
+    }
+
+    .storycontent {
+        align-items: center;
+    }
+
+    .storycontent h2 {
+        letter-spacing: 2px;
+    }
+
+    .serviceleft {
+        width: 100%;
+        padding-left: 0;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .storyimg {
+        margin: 0 auto;
+    }
+
+    /* process */
+    .process {
+        padding: 50px 0;
+    }
+
+    .processboxcntent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .precossbox {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .arrow img {
+        display: none;
+    }
+
+    /* Achievement Section */
+
+    .achievement-section {
+        padding: 50px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .section-title p {
+        font-size: 12px;
+    }
+
+    .achievement-cards {
+        justify-content: center;
+    }
+
+    .achievement-card {
+        width: 100%;
+    }
+
+
+    /* join now */
+
+
+    .joinus {
+        padding: 50px 0;
+    }
+
+    .joinuscontainer {
+        padding: 30px;
+    }
+
+    .joinuscontainer h2 {
+        font-size: 28px;
+    }
+
+    .joinuscontainer p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .joinuscontainer .btn {
+        padding: 10px 30px;
+        font-size: 12px;
+    }
+
+    /* footer */
+    .footer {
+        padding: 50px 0;
+    }
+
+    .footer-container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-container .footer-column1 {
+        width: 100%;
+    }
+
+    .footer-container .footer-column {
+        width: 100%;
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
